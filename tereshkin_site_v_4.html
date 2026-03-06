@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nikita Tereshkin — Visual Filmmaker</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter, sans-serif;background:#0b0b0b;color:#fff;overflow-x:hidden}
+section{padding:100px 10%}
+h1{font-size:64px;font-weight:600;letter-spacing:1px}
+h2{font-size:36px;margin-bottom:40px}
+p{opacity:.8;line-height:1.6}
+
+.hero{height:100vh;position:relative;display:flex;align-items:center}
+.hero video{position:absolute;width:100%;height:100%;object-fit:cover;top:0;left:0;filter:brightness(.45)}
+.hero-content{position:relative;max-width:700px}
+.btn{display:inline-block;margin-top:30px;padding:14px 28px;border:1px solid #fff;text-decoration:none;color:#fff;transition:.3s}
+.btn:hover{background:#fff;color:#000}
+
+.portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.portfolio-item{position:relative;cursor:pointer}
+.portfolio-item img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.portfolio-item:hover img{transform:scale(1.08);opacity:.8}
+
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px}
+.card{border:1px solid #333;padding:30px;transition:.3s}
+.card:hover{border-color:#fff;transform:translateY(-6px)}
+
+.cinematic{height:70vh;background-size:cover;background-position:center;background-attachment:fixed;display:flex;align-items:center;justify-content:center;text-align:center}
+
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
+.why div{border-left:2px solid #fff;padding-left:15px}
+
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.review{border:1px solid #333;padding:25px}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about img{width:100%;border-radius:6px}
+
+.contact{text-align:center}
+.footer{padding:40px;text-align:center;border-top:1px solid #222;margin-top:80px}
+
+@media(max-width:800px){
+h1{font-size:42px}
+.about{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<video autoplay muted loop playsinline>
+<source src="hero-video.mp4" type="video/mp4">
+</video>
+<div class="hero-content">
+<h1>Nikita Tereshkin</h1>
+<p>Visual filmmaker. Видео для брендов, событий и людей.</p>
+<a class="btn" href="https://t.me/Tereshkin_Video">Обсудить проект</a>
+</div>
+</section>
+
+<section>
+<h2>Портфолио</h2>
+<div class="portfolio-grid">
+<div class="portfolio-item"><img src="video1.jpg"></div>
+<div class="portfolio-item"><img src="video2.jpg"></div>
+<div class="portfolio-item"><img src="video3.jpg"></div>
+<div class="portfolio-item"><img src="video4.jpg"></div>
+<div class="portfolio-item"><img src="video5.jpg"></div>
+<div class="portfolio-item"><img src="video6.jpg"></div>
+</div>
+</section>
+
+<div class="cinematic" style="background-image:url('dramatic-photo.jpg')">
+<h2>Visual storytelling</h2>
+</div>
+
+<section>
+<h2>Услуги</h2>
+<div class="services">
+<div class="card"><h3>Автосъёмка</h3><p>Динамичные ролики для автомобильных брендов.</p></div>
+<div class="card"><h3>Реклама заведений</h3><p>Видео для ресторанов, баров и бизнеса.</p></div>
+<div class="card"><h3>Мероприятия</h3><p>Передача атмосферы событий.</p></div>
+<div class="card"><h3>Клипы</h3><p>Кинематографичные музыкальные видео.</p></div>
+<div class="card"><h3>Индивидуальные проекты</h3><p>Видео под конкретную задачу.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Почему стоит работать со мной</h2>
+<div class="why">
+<div><h3>Современная съёмка</h3><p>Актуальный визуальный стиль.</p></div>
+<div><h3>Быстрый монтаж</h3><p>Оптимальные сроки работы.</p></div>
+<div><h3>Соцсети</h3><p>Видео под Instagram, TikTok, Reels.</p></div>
+<div><h3>Индивидуальный подход</h3><p>Каждый проект уникален.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Отзывы</h2>
+<div class="reviews">
+<div class="review"><p>Отличная работа и быстрый результат.</p><b>— Клиент</b></div>
+<div class="review"><p>Видео получилось очень атмосферным.</p><b>— Бренд</b></div>
+<div class="review"><p>Профессиональный подход к деталям.</p><b>— Организатор события</b></div>
+</div>
+</section>
+
+<section class="about">
+<img src="nikita.jpg">
+<div>
+<h2>О Никите</h2>
+<p>Создаю видео, которые усиливают бренд и передают атмосферу. Работаю с коммерческими проектами, мероприятиями и индивидуальными съёмками.</p>
+</div>
+</section>
+
+<section class="contact">
+<h2>Обсудим ваш проект</h2>
+<p>Напишите мне в Telegram</p>
+<a class="btn" href="https://t.me/Tereshkin_Video">Написать</a>
+</section>
+
+<div class="footer">
+© Nikita Tereshkin
+</div>
+
+</body>
+</html>
